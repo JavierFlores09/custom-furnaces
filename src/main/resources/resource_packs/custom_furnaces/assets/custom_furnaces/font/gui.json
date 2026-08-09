@@ -1,0 +1,13 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "custom_furnaces:font/macerator_inventory.png",
+      "ascent": 13,
+      "height": 166,
+      "chars": [
+        "\ue000"
+      ]
+    }
+  ]
+}

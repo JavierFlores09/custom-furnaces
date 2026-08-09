@@ -1,0 +1,13 @@
+Custom Furnaces resource credits
+================================
+
+The macerator side, top, and front textures are derived from the Pulverizer
+assets in xenondevs/Nova-Addons at commit
+839690fde16b5b89821e62cad2fa79cf1db0ae17:
+
+https://github.com/xenondevs/Nova-Addons
+
+Copyright (C) 2023 xenondevs. Licensed under the GNU Lesser General Public
+License version 3. A copy of the upstream license is included at
+licenses/Nova-Addons-LICENSE.txt.
+
