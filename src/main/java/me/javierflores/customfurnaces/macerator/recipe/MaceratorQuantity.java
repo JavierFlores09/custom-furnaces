@@ -36,6 +36,19 @@ public record MaceratorQuantity(int numerator, int denominator) {
         }
     }
 
+    public MaceratorQuantity add(MaceratorQuantity other) {
+        var numerator = Math.addExact(
+            Math.multiplyExact(this.numerator, other.denominator),
+            Math.multiplyExact(other.numerator, this.denominator)
+        );
+        var denominator = Math.multiplyExact(this.denominator, other.denominator);
+        return new MaceratorQuantity(numerator, denominator);
+    }
+
+    public int itemCount() {
+        return Math.max(1, this.numerator / this.denominator);
+    }
+
     private static int greatestCommonDivisor(int left, int right) {
         while (right != 0) {
             var remainder = left % right;

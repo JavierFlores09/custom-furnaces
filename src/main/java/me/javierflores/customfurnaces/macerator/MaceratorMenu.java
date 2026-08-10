@@ -6,10 +6,10 @@ import net.minecraft.world.item.ItemStack;
 
 public final class MaceratorMenu extends FurnaceMenu {
 
-    private final MaceratorBlockEntity macerator;
+    private final Macerator macerator;
 
-    public MaceratorMenu(int containerId, Inventory inventory, MaceratorBlockEntity macerator) {
-        super(containerId, inventory, macerator, macerator.dataAccess());
+    public MaceratorMenu(int containerId, Inventory inventory, Macerator macerator) {
+        super(containerId, inventory, macerator.furnace(), macerator.dataAccess());
         this.macerator = macerator;
     }
 

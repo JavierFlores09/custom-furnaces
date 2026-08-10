@@ -11,6 +11,7 @@ public final class MaceratorKeys {
     static final NamespacedKey BLOCK_MARKER = pluginKey("macerator");
     static final NamespacedKey CRAFTING_RECIPE = pluginKey("macerator_recipe");
     public static final NamespacedKey RAW_GOLD_RECIPE = pluginKey("raw_gold_to_gold_dust");
+    public static final NamespacedKey COAL_DUST_RECIPE = pluginKey("coal_to_coal_dust");
 
     public static final NamespacedKey QUANTITY_NUMERATOR = itemDataKey("quantity_numerator");
     public static final NamespacedKey QUANTITY_DENOMINATOR = itemDataKey("quantity_denominator");

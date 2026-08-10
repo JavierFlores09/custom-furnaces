@@ -149,7 +149,7 @@ public final class MaceratorCookingRecipe extends AbstractCookingRecipe {
         return this.inputQuantity;
     }
 
-    MaceratorQuantity outputQuantity() {
+    public MaceratorQuantity outputQuantity() {
         return this.outputQuantity;
     }
 
@@ -157,8 +157,20 @@ public final class MaceratorCookingRecipe extends AbstractCookingRecipe {
         return this.resultPrototype;
     }
 
-    String outputUnit() {
+    public String outputUnit() {
         return this.outputUnit;
+    }
+
+    public ItemStack withQuantity(MaceratorQuantity quantity) {
+        return withQuantity(
+            this.resultPrototype,
+            quantity,
+            this.outputUnit
+        ).create();
+    }
+
+    public int resultMaxStackSize() {
+        return this.resultPrototype.create().getMaxStackSize();
     }
 
     private static ItemStackTemplate withQuantity(
@@ -184,7 +196,7 @@ public final class MaceratorCookingRecipe extends AbstractCookingRecipe {
         return ItemStackTemplate.fromNonEmptyStack(CraftItemStack.asNMSCopy(item));
     }
 
-    private static MaceratorQuantity readQuantity(ItemStack item) {
+    public static MaceratorQuantity readQuantity(ItemStack item) {
         var bukkitItem = CraftItemStack.asCraftMirror(item);
         var container = bukkitItem.getPersistentDataContainer();
         var numerator = container.get(MaceratorKeys.QUANTITY_NUMERATOR, PersistentDataType.INTEGER);

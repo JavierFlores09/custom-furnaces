@@ -21,7 +21,11 @@ public final class CustomFurnacesPlugin extends JavaPlugin {
     private ResourcePackSendListener resourcePackSendListener;
     private final MaceratorFuelRegistry maceratorFuels = new MaceratorFuelRegistry();
     private final MaceratorRecipes maceratorRecipes = new MaceratorRecipes();
-    private final MaceratorManager maceratorManager = new MaceratorManager(this, this.maceratorFuels);
+    private final MaceratorManager maceratorManager = new MaceratorManager(
+        this,
+        this.maceratorFuels,
+        this.maceratorRecipes
+    );
 
     public CustomFurnacesPlugin(CustomFurnacesConfiguration configuration, BundleInfo resourcePack, Path resourcePackPath) {
         this.configuration = configuration;
